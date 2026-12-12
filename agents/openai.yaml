@@ -1,0 +1,4 @@
+interface:
+  display_name: "Who Asked for This?"
+  short_description: "Review code for unrequested rules and needless complexity"
+  default_prompt: "Use $who-asked-for-this to review the current changes against my request. Show what users would notice, cite the code, and suggest the smallest safe fix."
